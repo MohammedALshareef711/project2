@@ -1,0 +1,186 @@
+/* 
+ * ملف التنسيقات (CSS)
+ * يحتوي على جميع التنسيقات الجمالية للنموذج
+ */
+
+/* إعادة تعيين التنسيقات الأساسية */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* تنسيقات الجسم الرئيسي */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* حاوية النموذج */
+.container {
+    width: 100%;
+    max-width: 450px;
+}
+
+/* غلاف النموذج */
+.form-wrapper {
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    padding: 40px;
+}
+
+/* عنوان النموذج */
+h1 {
+    color: #333;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* العنوان الفرعي */
+.subtitle {
+    color: #666;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* رسالة الحالة */
+.status-message {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 14px;
+    display: none;
+}
+
+.status-message.success {
+    display: block;
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.status-message.error {
+    display: block;
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* مجموعة الحقول */
+.form-group {
+    margin-bottom: 25px;
+}
+
+/* تسميات الحقول */
+.form-group label {
+    display: block;
+    color: #444;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* حقول الإدخال */
+.form-group input {
+    width: 100%;
+    height: 50px;
+    padding: 0 15px;
+    font-size: 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    color: #333;
+    background: #f9f9f9;
+    transition: all 0.3s ease;
+}
+
+/* تأثير عند التركيز على الحقل */
+.form-group input:focus {
+    outline: none;
+    border-color: #667eea;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* تنسيق حقول الإدخال عند الخطأ */
+.form-group input.error {
+    border-color: #e74c3c;
+}
+
+/* تنسيق حقول الإدخال عند النجاح */
+.form-group input.success {
+    border-color: #2ecc71;
+}
+
+/* رسائل الخطأ */
+.error-message {
+    display: block;
+    color: #e74c3c;
+    font-size: 12px;
+    margin-top: 5px;
+    min-height: 18px;
+}
+
+/* زر الإرسال */
+.submit-btn {
+    width: 100%;
+    height: 50px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* تأثير عند مرور الفأرة على الزر */
+.submit-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* تأثير عند تعطيل الزر */
+.submit-btn:disabled {
+    background: #bdc3c7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* رابط العودة */
+.back-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* تنسيق الرابط */
+.back-link a {
+    color: #667eea;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* تأثير عند مرور الفأرة على الرابط */
+.back-link a:hover {
+    text-decoration: underline;
+}
+
+/* استجابة للشاشات الصغيرة */
+@media (max-width: 480px) {
+    .form-wrapper {
+        padding: 25px;
+    }
+    
+    h1 {
+        font-size: 24px;
+    }
+}
